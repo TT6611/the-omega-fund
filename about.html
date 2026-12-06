@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About | The Omega Fund, Johns Hopkins University</title>
+<meta name="description" content="Learn about The Omega Fund, Johns Hopkins University's undergraduate investment club: our mission, our belief in non-traditional paths into finance, and how our sector teams work.">
+<meta name="theme-color" content="#1D232A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Omega Fund">
+<meta property="og:title" content="About | The Omega Fund, Johns Hopkins University">
+<meta property="og:description" content="Learn about The Omega Fund, Johns Hopkins University's undergraduate investment club: our mission, our belief in non-traditional paths into finance, and how our sector teams work.">
+<link rel="icon" href="images/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="The Omega Fund, home"><img src="images/logo.png" alt="The Omega Fund"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav id="mainNav" aria-label="Main">
+      <ul>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="people.html">People</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a class="cta" href="join.html">Join Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="title"><div class="wrap"><h1>About</h1></div></div>
+  <section>
+    <div class="wrap prose">
+      <p class="first">The Omega Fund (TOF) stands as the premier investment club founded at Johns Hopkins University, uniting a community of 30+ dedicated undergraduate investors. We exist to give students a true value investing experience, one built on applying rigorous valuation methods and managing a portfolio actively.</p>
+      <p>TOF is far more than a stepping stone to a finance career. It is a home for intellectually curious, ambitious students who never stop learning, and it equips them with a strong foundation for careers in investing and across finance.</p>
+      <p>Our core belief is that breaking into investment banking doesn’t require a traditional path. We bring together students from a non-target school with non-traditional majors, people outside the usual finance and accounting pipeline, and we help close the gap. It’s never too late to start chasing your finance dream in college. We look for potential regardless of background, then turn your unique strengths, industry knowledge, and skills into the qualities that matter in banking and, in the long run, in your future career.</p>
+      <p>Every member continues to grow through industry presentations, stock pitch competitions, mentorship programs, and alumni and employer events.</p>
+    </div>
+  </section>
+  <section class="alt">
+    <div class="wrap prose">
+      <h2>Organization</h2>
+      <p>Analysts split into small teams each semester, led and coached by a Sector Leader, and each takes ownership of a corner of the market: Consumers, Financials, Healthcare, Industrials, Natural Resources, Technology, Media and Telecomm (TMT), or the Portfolio Management Team. Within that space, the team hunts for opportunities, digs into the research, builds the financial models, and closes the cycle by making its case to the Investment Committee.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fname">The Omega Fund</div>
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="people.html">People</a></li>
+      <li><a href="alumni.html">Alumni</a></li>
+      <li><a href="join.html">Join Us</a></li>
+    </ul>
+    <div class="copy">© 2026 The Omega Fund · Johns Hopkins University</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var sectors=["Consumers","Financials","Healthcare","Industrials","Natural Resources","Technology, Media and Telecomm (TMT)","Portfolio Management Team"];
+  document.querySelectorAll("[data-sectors]").forEach(function(ul){
+    ul.innerHTML=sectors.map(function(s){return "<li>"+s+"</li>"}).join("");
+  });
+  var nav=document.getElementById("mainNav"),btn=document.getElementById("menuBtn");
+  btn.addEventListener("click",function(){
+    var o=nav.classList.toggle("open");btn.setAttribute("aria-expanded",o?"true":"false");
+  });
+})();
+</script>
+</body>
+</html>

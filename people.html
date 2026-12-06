@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>People | The Omega Fund, Johns Hopkins University</title>
+<meta name="description" content="Meet the people of The Omega Fund, the Johns Hopkins University undergraduate investment club.">
+<meta name="theme-color" content="#1D232A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Omega Fund">
+<meta property="og:title" content="People | The Omega Fund, Johns Hopkins University">
+<meta property="og:description" content="Meet the people of The Omega Fund, the Johns Hopkins University undergraduate investment club.">
+<link rel="icon" href="images/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="The Omega Fund, home"><img src="images/logo.png" alt="The Omega Fund"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav id="mainNav" aria-label="Main">
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="people.html" aria-current="page">People</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a class="cta" href="join.html">Join Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="title"><div class="wrap"><h1>People</h1></div></div>
+<div class="wrap soon"><p>This page is coming soon.</p></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fname">The Omega Fund</div>
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="people.html">People</a></li>
+      <li><a href="alumni.html">Alumni</a></li>
+      <li><a href="join.html">Join Us</a></li>
+    </ul>
+    <div class="copy">© 2026 The Omega Fund · Johns Hopkins University</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var sectors=["Consumers","Financials","Healthcare","Industrials","Natural Resources","Technology, Media and Telecomm (TMT)","Portfolio Management Team"];
+  document.querySelectorAll("[data-sectors]").forEach(function(ul){
+    ul.innerHTML=sectors.map(function(s){return "<li>"+s+"</li>"}).join("");
+  });
+  var nav=document.getElementById("mainNav"),btn=document.getElementById("menuBtn");
+  btn.addEventListener("click",function(){
+    var o=nav.classList.toggle("open");btn.setAttribute("aria-expanded",o?"true":"false");
+  });
+})();
+</script>
+</body>
+</html>

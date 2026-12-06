@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Omega Fund | Johns Hopkins University Investment Club</title>
+<meta name="description" content="The Omega Fund is the premier undergraduate investment club at Johns Hopkins University: 30+ student investors learning value investing and building a path into finance, whatever their background.">
+<meta name="theme-color" content="#1D232A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Omega Fund">
+<meta property="og:title" content="The Omega Fund | Johns Hopkins University Investment Club">
+<meta property="og:description" content="The Omega Fund is the premier undergraduate investment club at Johns Hopkins University: 30+ student investors learning value investing and building a path into finance, whatever their background.">
+<link rel="icon" href="images/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="The Omega Fund, home"><img src="images/logo.png" alt="The Omega Fund"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav id="mainNav" aria-label="Main">
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="people.html">People</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a class="cta" href="join.html">Join Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>The Omega Fund</h1>
+        <p class="lede">The Omega Fund stands as the premier investment club founded at Johns Hopkins University, uniting a community of 30+ dedicated undergraduate investors.</p>
+        <div class="btns">
+          <a class="btn solid" href="join.html">Join Us</a>
+          <a class="btn ghost" href="about.html">About</a>
+        </div>
+      </div>
+      <div class="arch" role="img" aria-label="Aerial view of the Johns Hopkins University Homewood campus">
+        <div class="img"></div>
+        <div class="badge"><b>30+</b><span>undergraduate investors</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div class="wrap">
+      <div><b>30+</b><span>dedicated undergraduate investors</span></div>
+      <div><b>7</b><span>teams, from Consumers to Portfolio Management</span></div>
+      <div><b>1</b><span>Investment Committee to make the case to</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap belief">
+      <h2>Bringing together non-target students in pursuit of excellence in finance.</h2>
+      <p>Our goal is to bring together students from non-target schools to pursue an unwavering commitment to excellence in finance. We welcome non-traditional majors and people outside the usual finance and accounting pipeline, and we help close the gap. We look for potential regardless of background.</p>
+      <p><a href="about.html">Read more about us</a></p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap teams">
+      <div>
+        <h2>Every analyst owns a corner of the market.</h2>
+        <p>Each semester, small teams led and coached by a Sector Leader hunt for opportunities, build the financial models, and make their case to the Investment Committee.</p>
+      </div>
+      <ul class="sectors" data-sectors></ul>
+    </div>
+  </section>
+
+  <section class="banner">
+    <div class="wrap">
+      <h2>It’s never too late to start.</h2>
+      <p>We look for potential regardless of background. If you’re curious about investing, we want to hear from you.</p>
+      <a class="btn" href="join.html">Join Us</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fname">The Omega Fund</div>
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="people.html">People</a></li>
+      <li><a href="alumni.html">Alumni</a></li>
+      <li><a href="join.html">Join Us</a></li>
+    </ul>
+    <div class="copy">© 2026 The Omega Fund · Johns Hopkins University</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var sectors=["Consumers","Financials","Healthcare","Industrials","Natural Resources","Technology, Media and Telecomm (TMT)","Portfolio Management Team"];
+  document.querySelectorAll("[data-sectors]").forEach(function(ul){
+    ul.innerHTML=sectors.map(function(s){return "<li>"+s+"</li>"}).join("");
+  });
+  var nav=document.getElementById("mainNav"),btn=document.getElementById("menuBtn");
+  btn.addEventListener("click",function(){
+    var o=nav.classList.toggle("open");btn.setAttribute("aria-expanded",o?"true":"false");
+  });
+})();
+</script>
+</body>
+</html>
